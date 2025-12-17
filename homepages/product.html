@@ -8,14 +8,17 @@
     <link rel="stylesheet" href="../stylehome/product.css">
 </head>
 <body>
-                <header class="oferta">
+            <header class="oferta">
                 <p>Sign up and get 20% off to your first order. <strong>Sign Up Now</strong></p>
-                <img class="X-vector" src="../img/X-vector.png" alt="">
+                <label for="close-offer">
+                    <img class="X-vector" src="../img/X-vector.png" alt="Close">
+                </label>
             </header>
         
             <nav class="navbar">
+              <img src="../img/3.png" alt="">
                 <h4>CRUD.STORE</h4>
-                <ul>
+                <ul class="nav-links">
                     <li><a href="">shop</a></li>
                     <li><a href="">On sale</a></li>
                     <li><a href="">New Arrivals</a></li>
@@ -23,10 +26,205 @@
                 </ul>
                 <input type="text">
                 <div class="icons">
-                    <img src="../img/tienda.png" alt="">
+                    <img src="../img/lupa.png" alt="">
+                    <img src="../img/tienda.png" class="tienda" onclick="location.href='../homepages/cart.html'" alt="Cart">
                     <img src="../img/user.png" alt="">
                 </div>   
             </nav>
+    
+            <main>
+    <section class="product">
+
+        <!-- Galería -->
+        <div class="gallery">
+            <div class="thumbnails">
+                <img src="../browse/image 2.png" alt="Thumbnail 1">
+                <img src="../browse/image 5.png" alt="Thumbnail 2">
+                <img src="../browse/image 6.png" alt="Thumbnail 3">
+            </div>
+
+            <div class="main-image">
+                <img src="../browse/image 1 (1).png" alt="Product Image">
+            </div>
+        </div>
+
+        <!-- Información -->
+        <div class="details">
+            <nav class="breadcrumb">
+                Home › Shop › Men › <span>T-shirts</span>
+            </nav>
+
+            <h1>One Life Graphic T-shirt</h1>
+
+            <div class="rating">
+                ★★★★☆ <span class="reviews">4.9</span>
+            </div>
+
+            <div class="price">
+                <span class="current">$260</span>
+                <span class="old">$300</span>
+                <span class="discount">-40%</span>
+            </div>
+
+            <p class="description">
+                This graphic t-shirt which is perfect for any occasion.
+                Crafted from a soft and breathable fabric, it offers superior comfort and style.
+            </p>
+
+            <div class="colors">
+                <p>Select Colors</p>
+                <span class="color green"></span>
+                <span class="color dark"></span>
+                <span class="color blue"></span>
+            </div>
+
+            <div class="sizes">
+                <p>Choose Size</p>
+                <button>Small</button>
+                <button>Medium</button>
+                <button class="active">Large</button>
+                <button>X-Large</button>
+            </div>
+
+            <div class="cart">
+                <div class="quantity">
+                    <span>-</span>
+                    <span>1</span>
+                    <span>+</span>
+                </div>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+
+    <!-- Tabs -->
+    <div class="reviews-tabs">
+        <button>Product Details</button>
+        <button class="active">Rating & Reviews</button>
+        <button>FAQs</button>
+    </div>
+
+    <!-- Header -->
+    <div class="reviews-header">
+        <h2>All Reviews <span>(451)</span></h2>
+
+        <div class="reviews-actions">
+            <select>
+                <option>Latest</option>
+                <option>Oldest</option>
+            </select>
+            <button class="write-review">Write a Review</button>
+        </div>
+    </div>
+
+    <div class="reviews-grid">
+
+        <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <h4>Samantha D. <span class="verified">✔</span></h4>
+            <p>
+                I absolutely love this t-shirt! The design is unique and the fabric feels so comfortable.
+            </p>
+            <small>Posted on August 14, 2023</small>
+        </article>
+
+        <article class="review-card">
+            <div class="stars">★★★★☆</div>
+            <h4>Alex M. <span class="verified">✔</span></h4>
+            <p>
+                The t-shirt exceeded my expectations! The colors are vibrant and the print quality is top-notch.
+            </p>
+            <small>Posted on August 15, 2023</small>
+        </article>
+
+        <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <h4>Ethan R. <span class="verified">✔</span></h4>
+            <p>
+                This t-shirt is a must-have for anyone who appreciates good design.
+            </p>
+            <small>Posted on August 16, 2023</small>
+        </article>
+
+        <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <h4>Olivia P. <span class="verified">✔</span></h4>
+            <p>
+                As a UI/UX enthusiast, I value simplicity and functionality. This t-shirt feels great to wear.
+            </p>
+            <small>Posted on August 17, 2023</small>
+        </article>
+
+        <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <h4>Liam K. <span class="verified">✔</span></h4>
+            <p>
+                A fusion of comfort and creativity. The fabric is soft and the design speaks volumes.
+            </p>
+            <small>Posted on August 18, 2023</small>
+        </article>
+
+        <article class="review-card">
+            <div class="stars">★★★★☆</div>
+            <h4>Ava H. <span class="verified">✔</span></h4>
+            <p>
+                I'm not just wearing a t-shirt; I'm wearing a piece of design philosophy.
+            </p>
+            <small>Posted on August 19, 2023</small>
+        </article>
+
+    </div>
+    <button class="load-more">Load More Reviews</button>
+
+     <h4 class="new" >NEW ARRIVALS</h4>
+    <section>
+    
+   <div class="cards-container">
+    <article class="card">
+            <img src="../shirt/shirtblack.png" alt="T-shirt with tape details">
+            <h3>T-shirt with Tape Details</h3>
+            <div class="rating">
+              ⭐⭐⭐⭐☆ <span>4.5/5</span>
+            </div>
+        
+            <p class="price">$120</p>
+    </article>
+    <article class="card">
+            <img src="../shirt/Frame 38.png" alt="T-shirt with tape details">
+            <h3>T-shirt with Tape Details</h3>
+            <div class="rating">
+              ⭐⭐⭐⭐☆ <span>4.5/5</span>
+            </div>
+        
+            <p class="price">$120</p>
+    </article>
+    <article class="card">
+            <img src="../shirt/Frame 34.png" alt="T-shirt with tape details">
+            <h3>T-shirt with Tape Details</h3>
+            <div class="rating">
+              ⭐⭐⭐⭐☆ <span>4.5/5</span>
+            </div>
+        
+            <p class="price">$120</p>
+    </article>
+    <article class="card">
+            <img src="../shirt/Frame 33.png" alt="T-shirt with tape details">
+            <h3>T-shirt with Tape Details</h3>
+            <div class="rating">
+              ⭐⭐⭐⭐☆ <span>4.5/5</span>
+            </div>
+        
+            <p class="price">$120</p>
+    </article>
+    </section>
+
+</section>
+
+
+
+</main>
 
 
 
@@ -45,7 +243,7 @@
 
 
 
-            
+
 <footer>
   <header class="footer-content">
   <section class="footer-input">

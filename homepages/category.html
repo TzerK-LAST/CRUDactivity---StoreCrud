@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../stylehome/category.css">
+    <link rel="stylesheet" href="../stylehome/main.css">
+</head>
+<body>
+            <header class="oferta">
+                <p>Sign up and get 20% off to your first order. <strong>Sign Up Now</strong></p>
+                <label for="close-offer">
+                    <img class="X-vector" src="../img/X-vector.png" alt="Close">
+                </label>
+            </header>
+        
+            <nav class="navbar">
+              <img src="../img/3.png" alt="">
+                <h4>CRUD.STORE</h4>
+                <ul class="nav-links">
+                    <li><a href="">shop</a></li>
+                    <li><a href="">On sale</a></li>
+                    <li><a href="">New Arrivals</a></li>
+                    <li><a href="">brands</a></li>
+                </ul>
+                <input type="text">
+                <div class="icons">
+                    <img src="../img/lupa.png" alt="">
+                    <img src="../img/tienda.png" class="tienda" onclick="location.href='../homepages/cart.html'" alt="Cart">
+                    <img src="../img/user.png" alt="">
+                </div>   
+            </nav>
+
+    <main class="container">
+        <section class="catalog">
+
+            <!-- TOGGLE -->
+            <input type="checkbox" id="filter-toggle" hidden>
+
+            <!-- Botón para abrir filtros en móvil -->
+            <label for="filter-toggle" class="filter-toggle-btn">
+                🔍 Show Filters
+            </label>
+
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+                <label for="filter-toggle" class="close-filters">
+                    <h3>Filters <span>×</span></h3>
+                </label>
+
+                <div class="filter">
+                    <h4>Category</h4>
+                    <ul>
+                        <li>T-shirts</li>
+                        <li>Shorts</li>
+                        <li>Shirts</li>
+                        <li>Hoodie</li>
+                        <li>Jeans</li>
+                    </ul>
+                </div>
+
+                <div class="filter">
+                    <h4>Price</h4>
+                    <div class="price">
+                        <span>$50</span>
+                        <span>$200</span>
+                    </div>
+                </div>
+
+                <div class="filter">
+                    <h4>Colors</h4>
+                    <div class="colors">
+                        <span class="c green"></span>
+                        <span class="c red"></span>
+                        <span class="c yellow"></span>
+                        <span class="c cyan"></span>
+                        <span class="c blue"></span>
+                        <span class="c purple"></span>
+                        <span class="c pink"></span>
+                        <span class="c black"></span>
+                    </div>
+                </div>
+
+                <div class="filter">
+                    <h4>Size</h4>
+                    <div class="sizes">
+                        <button>XX-Small</button>
+                        <button>X-Small</button>
+                        <button>Small</button>
+                        <button>Medium</button>
+                        <button class="active">Large</button>
+                        <button>X-Large</button>
+                        <button>XX-Large</button>
+                        <button>3X-Large</button>
+                        <button>4X-Large</button>
+                    </div>
+                </div>
+
+                <div class="filter">
+                    <h4>Dress Style</h4>
+                    <ul>
+                        <li>Casual</li>
+                        <li>Formal</li>
+                        <li>Party</li>
+                        <li>Gym</li>
+                    </ul>
+                </div>
+
+                <!-- APPLY -->
+                <label for="filter-toggle" class="apply apply-filters">
+                    Apply Filters
+                </label>
+            </aside>
+
+            <!-- PRODUCTS -->
+            <section class="products">
+                <header class="products-header">
+                    <h2>Casual</h2>
+                    <p>Showing 1–10 of 100 Products · Sort by: <strong>Most Popular</strong></p>
+                </header>
+
+                <div class="grid">
+
+                    <article class="card">
+                        <img src="../shirt-catergory/gradient.png" alt="">
+                        <h4>Gradient Graphic T-shirt</h4>
+                        <div class="stars">★★★★☆ <span>3.5/5</span></div>
+                        <div class="price">$145</div>
+                    </article>
+
+                    <article class="card">
+                        <img src="../shirt-catergory/polowith.png" alt="">
+                        <h4>Polo with Tipping Details</h4>
+                        <div class="stars">★★★★★ <span>4.5/5</span></div>
+                        <div class="price">$180</div>
+                    </article>
+
+                    <article class="card">
+                        <img src="../shirt-catergory/blackstriper.png" alt="">
+                        <h4>Black Striped T-shirt</h4>
+                        <div class="stars">★★★★☆ <span>5.0/5</span></div>
+                        <div class="price">$120 <small>$150</small> <em>-30%</em></div>
+                    </article>
+
+                    <article class="card">
+                        <img src="../shirt-catergory/skinny.png" alt="">
+                        <h4>Skinny Fit Jeans</h4>
+                        <div class="stars">★★★★☆ <span>3.5/5</span></div>
+                        <div class="price">$240 <small>$260</small> <em>-20%</em></div>
+                    </article>
+
+                    <article class="card">
+                        <img src="../shirt-catergory/checkered.png" alt="">
+                        <h4>Checkered Shirt</h4>
+                        <div class="stars">★★★★★ <span>4.5/5</span></div>
+                        <div class="price">$180</div>
+                    </article>
+
+                    <article class="card">
+                        <img src="../shirt-catergory/sleeves.png" alt="">
+                        <h4>Sleeve Striped T-shirt</h4>
+                        <div class="stars">★★★★☆ <span>4.5/5</span></div>
+                        <div class="price">$130 <small>$160</small> <em>-30%</em></div>
+                    </article>
+
+                    <article class="card">
+                        <img src="../shirt-catergory/vertical.png" alt="">
+                        <h4>Vertical Shirt</h4>
+                        <div class="stars">★★★★☆ <span>4.5/5</span></div>
+                        <div class="price">$212 <small>$232</small> <em>-20%</em></div>
+                    </article>
+
+                    <article class="card">
+                        <img src="../shirt-catergory/courage.png" alt="">
+                        <h4>courage shirt</h4>
+                        <div class="stars">★★★★☆ <span>4.5/5</span></div>
+                        <div class="price">$134</div>
+                    </article>
+
+                    <article class="card">
+                        <img src="../shirt-catergory/losee.png" alt="">
+                        <h4>Losee pant</h4>
+                        <div class="stars">★★★★☆ <span>4.5/5</span></div>
+                        <div class="price">$80</div>
+                    </article>
+
+                </div>
+
+                <div class="pagination">
+                    <button>Previous</button>
+                    <span class="active">1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>…</span>
+                    <span>10</span>
+                    <button>Next</button>
+                </div>
+            </section>
+
+        </section>
+    </main>
+
+    <footer>
+        <header class="footer-content">
+            <section class="footer-input">
+                <h2>
+                    STAY UP TO DATE ABOUT OUR<br>
+                    <span>LATEST OFFERS</span>
+                </h2>
+
+                <form class="footer-subscribe">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe to Newsletter</button>
+                </form>
+            </section>
+        </header>
+
+        <section class="footer-links">  
+            <div>
+                <h1>CRUD.STORE</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                <div class="social-icons">
+                    <img src="../img/logo-twitter 2.png" alt="">
+                    <img src="../img/facebook.png" alt="">
+                    <img src="../img/instagram.png" alt="">
+                    <img src="../img/github.png" alt="">
+                </div>
+            </div>
+
+            <article class="btn-footer-conent">
+                <div class="btn-footer-conent-text">
+                    <h2>resources</h2>
+                    <div>
+                        <ul>
+                            <li><a href="">free book </a></li>
+                            <li><a href="">development</a></li>
+                            <li><a href="">how to blog</a></li>
+                            <li><a href="">youtube playlist</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="btn-footer-conent-text">
+                    <h2>company</h2>
+                    <div>
+                        <ul>
+                            <li><a href="">about</a></li>
+                            <li><a href="">feature</a></li>
+                            <li><a href="">word</a></li>
+                            <li><a href="">career</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="btn-footer-conent-text">
+                    <h2>help</h2>
+                    <div>
+                        <ul>
+                            <li><a href="">Customers support</a></li>
+                            <li><a href="">delivery deatails</a></li>
+                            <li><a href="">term & conditions</a></li>
+                            <li><a href="">privacy policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="btn-footer-conent-text">
+                    <h2>FAQs</h2>
+                    <div>
+                        <ul>
+                            <li><a href="">account</a></li>
+                            <li><a href="">manage deliveries</a></li>
+                            <li><a href="">orders</a></li>
+                            <li><a href="">payment</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <div class="line"></div>
+
+        <section class="footer-bottom">
+            <p>CRUD.STORE.© 2025, All rights reserved. </p>
+            <div class="footer-bottom-links">
+                <img src="../img/mercadolibre.png" alt="">
+                <img src="../img/visa.png" alt="">
+                <img src="../img/mastercard.png" alt="">
+                <img src="../img/paypal.png" alt="">
+                <img src="../img/G Pay.png" alt="">
+            </div>
+        </section>
+    </footer>
+</body>
+</html>

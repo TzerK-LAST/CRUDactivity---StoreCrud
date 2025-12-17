@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'lilita one', sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #111;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1.5rem;
+}
+
+.product {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+/* Galería */
+.gallery {
+    display: flex;
+    gap: 1rem;
+}
+
+.thumbnails {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.thumbnails img {
+    width: 70px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.main-image img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* Detalles */
+.breadcrumb {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.rating {
+    color: #f4b400;
+    margin-bottom: 1rem;
+}
+
+.price {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.current {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.old {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.discount {
+    background: #ffe5e5;
+    color: #c00;
+    padding: 0.2rem 0.5rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.description {
+    margin-bottom: 1.5rem;
+    color: #444;
+}
+
+/* Colores */
+.colors p,
+.sizes p {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.color {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    margin-right: 0.5rem;
+    cursor: pointer;
+}
+
+.green { background: olive; }
+.dark { background: #222; }
+.blue { background: #1f2a44; }
+
+/* Tallas */
+.sizes button {
+    padding: 0.5rem 1rem;
+    margin-right: 0.5rem;
+    border-radius: 20px;
+    border: none;
+    background: #f1f1f1;
+    cursor: pointer;
+}
+
+.sizes .active {
+    background: #000;
+    color: #fff;
+}
+
+/* Carrito */
+.cart {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #f1f1f1;
+    padding: 0.7rem 1rem;
+    border-radius: 30px;
+}
+
+.add-cart {
+    flex: 1;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+
+.reviews {
+    margin-top: 4rem;
+}
+
+/* Tabs */
+.reviews-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 2rem;
+}
+
+.reviews-tabs button {
+    background: none;
+    border: none;
+    padding: 1rem;
+    cursor: pointer;
+    color: #777;
+    font-weight: 500;
+}
+
+.reviews-tabs .active {
+    color: #000;
+    border-bottom: 2px solid #000;
+}
+
+/* Header */
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    gap: 1rem;
+}
+
+.reviews-header h2 span {
+    color: #777;
+    font-weight: normal;
+}
+
+.reviews-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.reviews-actions select {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+}
+
+.write-review {
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    border: none;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Grid */
+.reviews-grid {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 1.5rem;
+}
+
+/* Card */
+.review-card {
+    border: 1px solid #eee;
+    border-radius: 16px;
+    padding: 1.5rem;
+    background: #fff;
+}
+
+.stars {
+    color: #f4b400;
+    margin-bottom: 0.5rem;
+}
+
+.review-card h4 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.verified {
+    color: green;
+    font-size: 0.8rem;
+}
+
+.review-card p {
+    color: #444;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.review-card small {
+    color: #888;
+}
+
+/* Load more */
+.load-more {
+    display: block;
+    margin: 2.5rem auto 0;
+    padding: 0.7rem 2rem;
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+}
+
+
+.new{
+    text-align: center;
+    margin-top: 5%;
+    font-size: 200%;
+    font-weight: bold;
+}
+
+
+.cards-container{
+    display: flex;
+    gap: 5%;
+    margin-top: 3%;
+    margin-bottom: 5%;
+    justify-content: center;
+}
+
+
+
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .product {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        flex-direction: column-reverse;
+    }
+
+    .thumbnails {
+        flex-direction: row;
+        justify-content: center;
+    }
+    
+        .reviews-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .reviews-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
