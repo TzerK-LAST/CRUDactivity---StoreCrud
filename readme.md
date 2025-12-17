@@ -118,4 +118,4 @@ Este proyecto es de uso educativo y demostrativo.
 
 ---
 
-✨ *CRUD.STORE — Find clothes that match your style*
+✨ *CRUD.STORE — Find clothes that match your style new*
